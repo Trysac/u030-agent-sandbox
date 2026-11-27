@@ -1,7 +1,6 @@
 # agent-sandbox
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-agent-sandbox)](https://pypi.org/project/trysac-agent-sandbox/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-agent-sandbox)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u030-agent-sandbox/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u030-agent-sandbox/actions/workflows/ci.yml)
 
 Policy guard for agent shell commands: allow-listed absolute executables, path roots, process-tree timeout, capped output and scrubbed environment.
@@ -28,10 +27,12 @@ Agents that run shell commands can hang, flood output, read secrets from the env
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-agent-sandbox
+pip install "git+https://github.com/Trysac/u030-agent-sandbox"
 # or
-uv add trysac-agent-sandbox
+uv add "git+https://github.com/Trysac/u030-agent-sandbox"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
